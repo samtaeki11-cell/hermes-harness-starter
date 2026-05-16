@@ -1,0 +1,19 @@
+# 민감 정보
+safe_keys.txt
+hermes.env
+*.key
+.env
+.secrets
+
+# 개인 설정
+.hermes/
+config/hermes.env
+
+# 로그 및 출력 파일
+*.log
+compound_errors/
+/mnt/DATA_4T/hermes/output/
+
+# 시스템 디렉토리
+/nvme/
+/mnt/
